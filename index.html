@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Crooked Crust | Sandwich Shop</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f7f4;
+    --text: #14302b;
+    --hero: #1f5c4d;
+    --hero-text: #fff6d6;
+    --accent: #f2b632;
+    --accent-text: #14302b;
+    --line: #b9cdc4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #10221e;
+      --text: #e8f1ec;
+      --hero: #1a4a3f;
+      --line: #35564c;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font: 1.05rem/1.6 "Bricolage Grotesque", system-ui, sans-serif; }
+  header { background: var(--hero); color: var(--hero-text); padding: 3rem 1.25rem 2.5rem; border-bottom: 14px solid var(--accent); }
+  .wrap { max-width: 40rem; margin: 0 auto; }
+  h1 { font-size: clamp(2.8rem, 13vw, 5rem); line-height: .95; font-weight: 800; margin-bottom: 1rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+  nav a { background: var(--accent); color: var(--accent-text); padding: .6rem 1.1rem; border-radius: 2rem; text-decoration: none; font-weight: 800; }
+  a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  section { padding: 2.5rem 1.25rem 0; }
+  h2 { font-size: 2rem; font-weight: 800; margin-bottom: .75rem; }
+  ul { list-style: none; }
+  li { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 0; border-bottom: 2px dotted var(--line); }
+  li p { font-size: .92rem; opacity: .85; }
+  .end { font-weight: 800; white-space: nowrap; }
+  address { font-style: normal; }
+  address a { color: inherit; display: inline-block; padding: .35rem 0; }
+  footer { padding: 2.5rem 1.25rem; font-size: .85rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>The Crooked Crust</h1>
+    <p>Thick-cut sandwiches, made to order.</p>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="menu">
+    <div class="wrap">
+      <h2>Menu</h2>
+      <ul>
+        <li><div><h3>The Classic Club</h3><p>Turkey, bacon, lettuce, tomato, mayo</p></div><span class="end">$11.50</span></li>
+        <li><div><h3>Smoky Beef Stack</h3><p>Roast beef, smoked cheddar, onions, horseradish</p></div><span class="end">$12.75</span></li>
+        <li><div><h3>Garden Crunch</h3><p>Hummus, cucumber, peppers, greens, feta</p></div><span class="end">$9.75</span></li>
+        <li><div><h3>Soup of the Day</h3><p>Ask at the counter</p></div><span class="end">$5.50</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="wrap">
+      <h2>Opening hours</h2>
+      <ul>
+        <li><span>Monday to Friday</span><span class="end">10am – 8pm</span></li>
+        <li><span>Saturday</span><span class="end">11am – 7pm</span></li>
+        <li><span>Sunday</span><span class="end">Closed</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <address>
+        123 Example Street, Anytown<br>
+        <a href="tel:+17095550123">(709) 555-0123</a><br>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </address>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">A practice website. This shop is made up.</div>
+</footer>
+
+</body>
+</html>
